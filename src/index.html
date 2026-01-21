@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Retro Snake Game 2.0</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="gameWrapper">
+        <div id="highScores"></div>
+        <div id="gameContainer">
+            <div id="gameHeader">
+                <button id="pauseBtn" aria-label="Pause Game">II</button>
+                <div id="score">SCORE: 0</div>
+                <div id="level">LVL: 1</div>
+            </div>
+
+            <div id="canvasWrapper">
+                <canvas id="gameCanvas" width="600" height="600"></canvas>
+                <div id="pauseOverlay">
+                    <div class="pause-content">
+                        <h2>PAUSED</h2>
+                        <p>PRESS SPACE OR TAP ICON</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="controls">
+                <div class="control-row">
+                    <button class="controlBtn" id="upBtn">▲</button>
+                </div>
+                <div class="control-row middle-row">
+                    <button class="controlBtn" id="leftBtn">◀</button>
+                    <button class="controlBtn" id="downBtn">▼</button>
+                    <button class="controlBtn" id="rightBtn">▶</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
